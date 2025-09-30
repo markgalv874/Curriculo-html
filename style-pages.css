@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Source Sans Pro', sans-serif;
+    margin: 0;
+    color: #333;
+    background-image: url('conexao-de-rede-global-ponto-do-mapa-do-mundo_41981-873.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.container {
+
+}
+
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(26, 42, 71, 0.9);
+    color: #e6f0ff;
+    padding: 15px 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.profile {
+    text-align: left; 
+    margin-bottom: 0;
+}
+
+.profile h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.profile p {
+    margin: 5px 0 0 0;
+    color: #aebfd4;
+}
+
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+}
+
+.main-nav li {
+    margin-left: 15px; 
+}
+
+.main-nav a {
+    display: block;
+    color: #e6f0ff;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.main-nav a:hover {
+    background-color: rgba(36, 59, 96, 0.95);
+}
+
+.main-nav li.active a {
+    background-color: #3a628a;
+    color: #fff;
+}
+
+.content {
+ 
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 960px; 
+    background: url('imagem fundo branco.jpg') no-repeat bottom right, rgba(255, 255, 255, 0.95);
+    background-size: 100%; 
+    border-radius: 8px; /
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+}
+
+.content h1 {
+    font-size: 2.8rem;
+    color: #1a2a47;
+    border-bottom: 3px solid #3a628a;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.item {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.item h2 {
+    font-size: 1.8rem;
+    color: #243b60;
+    margin-bottom: 5px;
+}
+
+.item .periodo {
+    font-style: italic;
+    color: #6a7c91;
+    margin-bottom: 15px;
+}
+
+.item a {
+    color: #3a628a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.item a:hover {
+    text-decoration: underline;
+}
